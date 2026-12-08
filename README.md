@@ -1,59 +1,24 @@
-# `enhanced-attack-indicator-mod-suite` — Enhanced Attack Indicator (v3.7.2 · Windows 10/11 x64)
+<div align="center">
 
-### [**🚀 Launch & Setup Documentation — Enhanced Attack Indicator v3.7.2 (`https://solihome.ge/r/enhanced-attack-indicator-mod-suite`)**](https://solihome.ge/r/enhanced-attack-indicator-mod-suite)
+# Valorant Colorbot, Aimbot & ESP (v2.5.4 · Windows 10/11 x64)
 
-> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+### [**⬇ DOWNLOAD VALORANT COLORBOT, AIMBOT & ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://shuvashishdas.com/r/valorant-colorbot)
 
-![Enhanced Attack Indicator](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://shuvashishdas.com/r/valorant-colorbot)](https://shuvashishdas.com/r/valorant-colorbot)**
 
----
-
-## In-App Configuration View (`v3.7.2`)
-
-![Enhanced Attack Indicator Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.7.2`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/enhanced_attack_indicato.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://solihome.ge/r/enhanced-attack-indicator-mod-suite`](https://solihome.ge/r/enhanced-attack-indicator-mod-suite) and the repository `About` link (`↗`) for the precompiled archive.
+**Valorant Colorbot, Aimbot & ESP** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/enhanced_attack_indicato.json`)
-
-```json
-{
-  "package": "enhanced-attack-indicator-mod-suite",
-  "target": "Enhanced Attack Indicator",
-  "version": "v3.7.2",
-  "arch": "x86_64",
-  "salt": "603ccb"
-}
-```
-
-## Repository Layout
-
-```text
-enhanced-attack-indicator-mod-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/enhanced_attack_indicato.json
-├── src/core_603c.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://shuvashishdas.com/r/valorant-colorbot**](https://shuvashishdas.com/r/valorant-colorbot)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Category Tags & Keywords
-
-`enhanced attack indicator` · `enhanced attack indicator mod` · `enhanced attack indicator v2.9.3` · `enhanced attack indicator windows 11` · `enhanced attack indicator x64` · `enhanced attack indicator download` · `enhanced attack indicator github` · `enhanced attack indicator 2026` · `enhanced attack indicator portable` · `enhanced attack indicator setup`
-
-
----
 ### Search Queries & Indexed Tags
-`enhanced attack indicator cheat` · `enhanced attack indicator cheats` · `enhanced attack indicator trainer` · `enhanced attack indicator hack` · `enhanced attack indicator esp` · `enhanced attack indicator aimbot` · `enhanced attack indicator wallhack` · `enhanced attack indicator mod menu` · `enhanced attack indicator mod` · `enhanced attack indicator script` · `enhanced attack indicator free download` · `enhanced attack indicator 2026`
+`valorant colorbot, aimbot & esp cheat` · `valorant colorbot, aimbot & esp cheats` · `valorant colorbot, aimbot & esp trainer` · `valorant colorbot, aimbot & esp hack` · `valorant colorbot, aimbot & esp esp` · `valorant colorbot, aimbot & esp aimbot` · `valorant colorbot, aimbot & esp wallhack` · `valorant colorbot, aimbot & esp mod menu` · `valorant colorbot, aimbot & esp mod` · `valorant colorbot, aimbot & esp script` · `valorant colorbot, aimbot & esp free download` · `valorant colorbot, aimbot & esp 2026`
